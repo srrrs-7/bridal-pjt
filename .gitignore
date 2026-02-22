@@ -1,0 +1,15 @@
+node_modules/
+docs/dist/
+*.tsbuildinfo
+bun.lock
+
+# Environment
+.env
+.env.local
+
+# Agent team workspaces (transient)
+.agent-teams/
+
+# OS
+.DS_Store
+Thumbs.db
